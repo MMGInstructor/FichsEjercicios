@@ -1,6 +1,6 @@
 #/bin/bash
 # Script de configuracion de simulacro de examen 1
-# Last Update: 15-Octubre-2026
+# Last Update: 17-Diciembre-2026
 
 # El script se debe ejecutar en server0 como root
 
@@ -54,7 +54,7 @@ echo "Bienvenido a server0" > /html/index.html
 
 echo "Creando usuario pedro"
 useradd -c "Pedro Lopez" pedro
-echo "redhat123" | passwd --stdin pedro
+echo "redhat123" | passwd --stdin pedro &> /dev/null
 echo "FIN inicialización de server0"
 exit
 
